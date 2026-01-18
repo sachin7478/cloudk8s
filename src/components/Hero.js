@@ -1,6 +1,7 @@
 import React from 'react';
 import TechImg from '../assets/tech-illustration-1.webp';
-import logo from '../assets/cloudk8s-logo-transparent.webp';
+//import logo from '../assets/cloudk8s-logo-transparent.png';
+import logo from '../assets/icons/logo-192x192.png'
 
 export default function Hero() {
   return (
