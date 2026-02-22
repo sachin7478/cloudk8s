@@ -21,7 +21,7 @@ export default function Hero() {
           </p>
 
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="#contact" className="inline-block px-6 py-3 bg-white text-indigo-600 font-semibold rounded-md shadow-lg hover:shadow-xl hover:bg-indigo-50 transition duration-300">Get a Free Consultation</a>
+            <a href="#contact" className="inline-block px-6 py-3 bg-white text-indigo-700 font-semibold rounded-md shadow-lg hover:shadow-xl hover:text-purple-600 hover:bg-indigo-50 transition duration-300">Get a Free Consultation</a>
             <a href="#services" className="inline-block px-6 py-3 text-white border-2 border-white rounded-md hover:bg-white/10 transition duration-300 font-semibold">Explore Services</a>
           </div>
         </div>
