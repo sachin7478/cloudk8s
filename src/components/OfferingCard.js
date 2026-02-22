@@ -7,7 +7,7 @@ export default function OfferingCard({ icon, title }) {
       role="article"
       aria-labelledby={`offering-${title.replace(/\s+/g, '-').toLowerCase()}`}
     >
-      <div className="w-14 h-14 rounded-md bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center text-white shadow-lg">
+      <div className="w-14 h-14 rounded-md bg-gradient-to-br from-indigo-500 via-blue-500 to-pink-500 flex items-center justify-center text-white shadow-lg">
         {icon ?? (
           <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
             <circle cx="12" cy="12" r="3" />

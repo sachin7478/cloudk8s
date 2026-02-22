@@ -5,7 +5,7 @@ import logo from '../assets/icons/logo-192x192.png'
 
 export default function Hero() {
   return (
-    <header className="bg-gradient-to-br from-indigo-600 via-purple-500 to-pink-500 text-white animate-on-view">
+    <header className="bg-gradient-to-br from-indigo-600 via-blue-500 to-pink-500 text-white animate-on-view">
       <div className="max-w-6xl mx-auto px-6 py-16 lg:py-24 grid gap-8 lg:grid-cols-2 items-center">
         <div>
           <div className="hidden inline-flex items-center gap-3 mb-4">

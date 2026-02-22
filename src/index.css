@@ -21,3 +21,11 @@ html {
 	opacity: 1;
 	transform: translateY(0);
 }
+.via-blue-500 {
+	--tw-gradient-to: rgb(44 65 144) var(--tw-gradient-to-position);
+	--tw-gradient-stops: var(--tw-gradient-from),
+		#47a7d8 var(--tw-gradient-via-position),
+		var(--tw-gradient-to);
+
+}
+	    
